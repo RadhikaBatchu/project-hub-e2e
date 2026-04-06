@@ -34,6 +34,10 @@ This project provides a structured setup for writing and running automated E2E t
   - **auth** - test for authentication
 - **api** - API tests
 
+## Manual testing consideration
+
+•⁠ ⁠⁠Decided that the interaction between regular/admin users should be best tested manually as setting it requires interactions between 2 users of those roles
+
 ## Scripts
 
 Run scripts using `pnpm`:
