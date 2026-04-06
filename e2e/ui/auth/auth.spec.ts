@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { testIds } from "../../../utils/testIds";
+import { testIds } from "../../../constants/testIds";
 import { env } from "../../../env";
 import AxeBuilder from "@axe-core/playwright";
 

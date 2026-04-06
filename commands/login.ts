@@ -1,5 +1,5 @@
 import { expect, Page, APIRequestContext } from "@playwright/test";
-import { testIds } from "../utils/testIds";
+import { testIds } from "../constants/testIds";
 
 export const login = async (page: Page, username: string, password: string) => {
   await page.goto("/");
